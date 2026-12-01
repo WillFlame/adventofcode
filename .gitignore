@@ -8,4 +8,6 @@ target/
 .bsp
 .metals
 .scala-build
+.cpcache
 input.txt
+
